@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:camel="http://camel.apache.org/schema/spring"
+       xmlns:jdbc="http://www.springframework.org/schema/jdbc"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd
+           http://camel.apache.org/schema/spring http://camel.apache.org/schema/spring/camel-spring.xsd
+           http://www.springframework.org/schema/jdbc http://www.springframework.org/schema/jdbc/spring-jdbc.xsd">
+
+    <bean id="jmxEventNotifier" class="org.apache.camel.management.JmxNotificationEventNotifier">
+        <property name="source" value="sdc"/>
+        <property name="ignoreCamelContextEvents" value="true"/>
+    </bean>
+
+    <bean id="opendata_assemblee_nationale" class="org.postgresql.ds.PGSimpleDataSource">
+    	<property name="serverNames" value="localhost"/>
+    	<property name="databaseName" value="OPENDATA_ASSEMBLEE_NATIONALE"/>
+    	<property name="portNumbers" value="5432"/>
+    	<property name="user" value="postgres"/>
+    	<property name="password" value="1234"/>
+	</bean>
+
+    <bean id="jmsFactory" class="org.apache.activemq.ActiveMQConnectionFactory">
+        <property name="brokerURL" value="tcp://localhost:61616" />
+    </bean>
+
+    <bean id="JSONToHeadersBean" class="beans.JSONToHeadersBean" />
+
+</beans>

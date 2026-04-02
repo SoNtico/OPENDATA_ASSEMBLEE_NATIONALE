@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_XE5KACxLEfGvBc8YUcfZnw" confirmationNeeded="false" name="Default">
+  <contextParameter xmi:id="_XE5KASxLEfGvBc8YUcfZnw" comment="" name="FICHIER_COLLABORATEUR_FieldSeparator" prompt="FICHIER_COLLABORATEUR_FieldSeparator?" promptNeeded="false" repositoryContextId="" type="id_String" value="&quot;;&quot;"/>
+  <contextParameter xmi:id="_XE5KAixLEfGvBc8YUcfZnw" comment="" name="FICHIER_COLLABORATEUR_RowSeparator" prompt="FICHIER_COLLABORATEUR_RowSeparator?" promptNeeded="false" repositoryContextId="" type="id_String" value="&quot;\n&quot;"/>
+  <contextParameter xmi:id="_XE5KAyxLEfGvBc8YUcfZnw" comment="" name="FICHIER_COLLABORATEUR_File" prompt="FICHIER_COLLABORATEUR_File?" promptNeeded="false" repositoryContextId="" type="id_File" value="C:/Talend/workspace_talend/source/collaborateur/collaborateur.csv"/>
+  <contextParameter xmi:id="_XE5KBCxLEfGvBc8YUcfZnw" comment="" name="FICHIER_COLLABORATEUR_Encoding" prompt="FICHIER_COLLABORATEUR_Encoding?" promptNeeded="false" repositoryContextId="" type="id_String" value="ISO-8859-1"/>
+  <contextParameter xmi:id="_XE5KBSxLEfGvBc8YUcfZnw" comment="" name="FICHIER_COLLABORATEUR_Header" prompt="FICHIER_COLLABORATEUR_Header?" promptNeeded="false" repositoryContextId="" type="id_Integer" value="1"/>
+</talendfile:ContextType>

@@ -1,0 +1,23 @@
+{
+  "itemId" : "_uWwG8CxLEfGvBc8YUcfZnw",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_XEKKMCxLEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_XE5KASxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_FieldSeparator"
+    }, {
+      "id" : "_XE5KAixLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_RowSeparator"
+    }, {
+      "id" : "_XE5KAyxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_File"
+    }, {
+      "id" : "_XE5KBCxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_Encoding"
+    }, {
+      "id" : "_XE5KBSxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_Header"
+    } ]
+  } ]
+}

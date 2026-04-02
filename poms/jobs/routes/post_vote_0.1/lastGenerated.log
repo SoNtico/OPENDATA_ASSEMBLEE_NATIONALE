@@ -1,0 +1,71 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/C:/Talend/Studio/plugins/org.eclipse.m2e.maven.runtime.slf4j.simple_1.18.0.20210402-1458/jars/slf4j-simple-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [file:/C:/Talend/Studio/configuration/org.eclipse.osgi/446/0/.cp/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.SimpleLoggerFactory]
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] OPENDATA_ASSEMBLEE_NATIONALE post_vote-0.1.0 (0.1,Routes) Kar      [pom]
+[INFO] OPENDATA_ASSEMBLEE_NATIONALE post_vote-0.1.0 (0.1,Routes) Bundle   [jar]
+[INFO] OPENDATA_ASSEMBLEE_NATIONALE post_vote-0.1.0 (0.1,Routes) Feature  [pom]
+[INFO] 
+[INFO] ----< org.example.opendata_assemblee_nationale.route:post_vote-Kar >----
+[INFO] Building OPENDATA_ASSEMBLEE_NATIONALE post_vote-0.1.0 (0.1,Routes) Kar 0.1.0 [1/3]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] ------< org.example.opendata_assemblee_nationale.route:post_vote >------
+[INFO] Building OPENDATA_ASSEMBLEE_NATIONALE post_vote-0.1.0 (0.1,Routes) Bundle 0.1.0 [2/3]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:resources (default-resources) @ post_vote ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 5 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.6.1:compile (default-compile) @ post_vote ---
+[INFO] Not compiling main sources
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:testResources (default-testResources) @ post_vote ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.6.1:testCompile (default-testCompile) @ post_vote ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- maven-surefire-plugin:2.20:test (default-test) @ post_vote ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- maven-jar-plugin:3.0.2:jar (default-jar) @ post_vote ---
+[INFO] Building jar: C:\Talend\workspace_talend\OPENDATA_ASSEMBLEE_NATIONALE\poms\jobs\routes\post_vote_0.1\target\post_vote-0.1.0.jar
+[INFO] 
+[INFO] --- maven-assembly-plugin:3.0.0:single (default) @ post_vote ---
+[INFO] Reading assembly descriptor: C:\Talend\workspace_talend\OPENDATA_ASSEMBLEE_NATIONALE\poms\jobs\routes\post_vote_0.1/src/main/assemblies/assembly.xml
+[INFO] Building jar: C:\Talend\workspace_talend\OPENDATA_ASSEMBLEE_NATIONALE\poms\jobs\routes\post_vote_0.1\target\post_vote-0.1.0.jar
+[WARNING] Configuration option 'appendAssemblyId' is set to false.
+Instead of attaching the assembly file: C:\Talend\workspace_talend\OPENDATA_ASSEMBLEE_NATIONALE\poms\jobs\routes\post_vote_0.1\target\post_vote-0.1.0.jar, it will become the file for main project artifact.
+NOTE: If multiple descriptors or descriptor-formats are provided for this project, the value of this file will be non-deterministic!
+[WARNING] Replacing pre-existing project main-artifact file: C:\Talend\workspace_talend\OPENDATA_ASSEMBLEE_NATIONALE\poms\jobs\routes\post_vote_0.1\target\post_vote-0.1.0.jar
+with assembly file: C:\Talend\workspace_talend\OPENDATA_ASSEMBLEE_NATIONALE\poms\jobs\routes\post_vote_0.1\target\post_vote-0.1.0.jar
+[INFO] 
+[INFO] --< org.example.opendata_assemblee_nationale.route:post_vote-feature >--
+[INFO] Building OPENDATA_ASSEMBLEE_NATIONALE post_vote-0.1.0 (0.1,Routes) Feature 0.1.0 [3/3]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- osgihelper-maven-plugin:8.0.1:generate (feature-helper) @ post_vote-feature ---
+[INFO] Resolve mvn:org.example.opendata_assemblee_nationale.route/post_vote/0.1.0
+[INFO] 
+[INFO] --- karaf-maven-plugin:4.2.10:kar (create-kar) @ post_vote-feature ---
+[INFO] Building jar: C:\Talend\workspace_talend\OPENDATA_ASSEMBLEE_NATIONALE\poms\jobs\routes\post_vote_0.1\target\post_vote_0_1.kar
+[WARNING] Your project should use the "kar" packaging or configure a "classifier" for kar attachment
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for OPENDATA_ASSEMBLEE_NATIONALE post_vote-0.1.0 (0.1,Routes) Kar 0.1.0:
+[INFO] 
+[INFO] OPENDATA_ASSEMBLEE_NATIONALE post_vote-0.1.0 (0.1,Routes) Kar SUCCESS [  0.000 s]
+[INFO] OPENDATA_ASSEMBLEE_NATIONALE post_vote-0.1.0 (0.1,Routes) Bundle SUCCESS [  1.913 s]
+[INFO] OPENDATA_ASSEMBLEE_NATIONALE post_vote-0.1.0 (0.1,Routes) Feature SUCCESS [  1.129 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.176 s
+[INFO] Finished at: 2026-04-02T14:14:26+02:00
+[INFO] ------------------------------------------------------------------------

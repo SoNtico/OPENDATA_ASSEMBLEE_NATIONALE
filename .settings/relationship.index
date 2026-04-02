@@ -1,0 +1,311 @@
+[ {
+  "baseItem" : {
+    "id" : "_8LvDICwyEfGvBc8YUcfZnw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "version" : "Latest",
+    "type" : "context"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_Fp0IECzsEfGtV9jpnIFupw",
+    "version" : "0.2",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_H-0YMCxKEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_XEKKMCxLEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_gc-wMCxKEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_uWwG8CxLEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ylrCoCxEEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_gc-wMCxKEfGvBc8YUcfZnw - Depute_Metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_uWwG8CxLEfGvBc8YUcfZnw - collaborateur_metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_FsNIgNV5Ee6ULJNqAYJ87Q",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "version" : "Latest",
+    "type" : "context"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_Hb2ykC2eEfGauqnVVUcOfw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "built-in",
+    "version" : "Latest",
+    "type" : "context"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_JqvcgC0QEfGtV9jpnIFupw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_ylrCoCxEEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_aoge4CxEEfGvBc8YUcfZnw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_H-0YMCxKEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_XEKKMCxLEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_gc-wMCxKEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_uWwG8CxLEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ylrCoCxEEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_gc-wMCxKEfGvBc8YUcfZnw - Depute_Metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_uWwG8CxLEfGvBc8YUcfZnw - collaborateur_metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_aoge4CxEEfGvBc8YUcfZnw",
+    "version" : "0.2",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_H-0YMCxKEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_XEKKMCxLEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_gc-wMCxKEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_uWwG8CxLEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ylrCoCxEEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_gc-wMCxKEfGvBc8YUcfZnw - Depute_Metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_uWwG8CxLEfGvBc8YUcfZnw - collaborateur_metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_iIbssC0LEfGtV9jpnIFupw",
+    "version" : "0.2",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_H-0YMCxKEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_XEKKMCxLEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_gc-wMCxKEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_uWwG8CxLEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ylrCoCxEEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_gc-wMCxKEfGvBc8YUcfZnw - Depute_Metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_uWwG8CxLEfGvBc8YUcfZnw - collaborateur_metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_iyOvECz0EfGtV9jpnIFupw",
+    "version" : "0.2",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_H-0YMCxKEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_XEKKMCxLEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_gc-wMCxKEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_uWwG8CxLEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ylrCoCxEEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_gc-wMCxKEfGvBc8YUcfZnw - Depute_Metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_uWwG8CxLEfGvBc8YUcfZnw - collaborateur_metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_qIdmsCz9EfGtV9jpnIFupw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_ylrCoCxEEfGvBc8YUcfZnw",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+} ]

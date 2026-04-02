@@ -1,0 +1,3 @@
+$fileDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+cd $fileDir
+java '-Dtalend.component.manager.m2.repository=%cd%/../lib' '-Xms256M' '-Xmx1024M' -cp '.;../lib/routines.jar;../lib/log4j-slf4j-impl-2.13.2.jar;../lib/log4j-api-2.13.2.jar;../lib/log4j-core-2.13.2.jar;../lib/commons-logging-1.1.jar;../lib/jboss-marshalling-2.0.12.Final.jar;../lib/commons-compress-1.21.jar;../lib/commons-codec-1.14.jar;../lib/commons-httpclient-3.0.1.jar;../lib/jcifs-1.3.0.jar;../lib/talendzip-1.2-20210901.jar;../lib/zip4j-1.3.3.jar;../lib/checkArchive-1.2-20210901.jar;../lib/dom4j-2.1.3.jar;../lib/slf4j-api-1.7.29.jar;../lib/ant-1.10.9.jar;../lib/talendcsv-1.0.0.jar;../lib/crypto-utils-0.31.12.jar;dl_data_0_1.jar;' opendata_assemblee_nationale.dl_data_0_1.DL_DATA --context=DEV $args

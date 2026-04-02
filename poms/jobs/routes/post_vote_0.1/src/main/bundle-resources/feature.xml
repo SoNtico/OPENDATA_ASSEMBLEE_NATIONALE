@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<features xmlns="http://karaf.apache.org/xmlns/features/v1.6.0" name="post_vote-feature">
+    <feature name="post_vote-feature" version="0.1.0">
+        <feature>camel-xmljson</feature>
+        <feature>camel-jsonpath</feature>
+        <feature>camel-sql</feature>
+        <feature>camel-blueprint</feature>
+        <feature>camel-spring</feature>
+        <feature>camel-core</feature>
+        <feature>camel-juel</feature>
+        <feature>camel-jms</feature>
+        <feature>camel-jetty</feature>
+        <feature>http</feature>
+        <feature>camel-cxf</feature>
+        <feature>camel-http</feature>
+        <bundle>mvn:org.example.opendata_assemblee_nationale.route/post_vote/0.1.0</bundle>
+        <config name="post_vote.talendcontext.PRD" override="true">
+work_queue_dead= Q.DEAD.VOTE
+work_queue_cortex=http://0.0.0.0:8041/assemblee_nationale
+DIR_RACINE=
+P_VAR_LOG_Filename=
+work_http_consume=
+P_VAR_LOG_Dir=
+</config>
+        <config name="post_vote.talendcontext.DEV" override="true">
+work_queue_dead= Q.DEAD.VOTE
+work_queue_cortex=http://0.0.0.0:8041/assemblee_nationale
+DIR_RACINE=C:/Talend/workspace_talend/
+P_VAR_LOG_Filename=log_catcher.csv
+work_http_consume=
+P_VAR_LOG_Dir=C:/workspace_talend/log/
+</config>
+        <config name="post_vote.talendcontext.QUAL" override="true">
+work_queue_dead= Q.DEAD.VOTE
+work_queue_cortex=http://0.0.0.0:8041/assemblee_nationale
+DIR_RACINE=
+P_VAR_LOG_Filename=
+work_http_consume=
+P_VAR_LOG_Dir=
+</config>
+        <config name="post_vote.talendcontext.Default" override="true">
+work_queue_dead= Q.DEAD.VOTE
+work_queue_cortex=http://0.0.0.0:8041/assemblee_nationale
+DIR_RACINE=C:/Talend/workspace_talend/
+P_VAR_LOG_Filename=log_catcher.csv
+work_http_consume=http://0.0.0.0:8041/assemblee_nationale
+P_VAR_LOG_Dir=C:/workspace_talend/log/
+</config>
+    </feature>
+</features>

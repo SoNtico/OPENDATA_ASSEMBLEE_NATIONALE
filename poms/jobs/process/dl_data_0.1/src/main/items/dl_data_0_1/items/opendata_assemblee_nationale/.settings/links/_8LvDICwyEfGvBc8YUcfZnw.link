@@ -1,0 +1,55 @@
+{
+  "itemId" : "_8LvDICwyEfGvBc8YUcfZnw",
+  "contextList" : [ {
+    "contextName" : "PRD",
+    "repoId" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_K18i4yw1EfGvBc8YUcfZnw",
+      "name" : "DIR_RACINE"
+    } ]
+  }, {
+    "contextName" : "PRD",
+    "repoId" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "parameterList" : [ {
+      "id" : "_CODtAdWBEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Dir"
+    }, {
+      "id" : "_CODtAtWBEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Filename"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_K18i4Sw1EfGvBc8YUcfZnw",
+      "name" : "DIR_RACINE"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "parameterList" : [ {
+      "id" : "_t16vMdWAEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Dir"
+    }, {
+      "id" : "_BLSocNWBEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Filename"
+    } ]
+  }, {
+    "contextName" : "QUAL",
+    "repoId" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_K18i5Sw1EfGvBc8YUcfZnw",
+      "name" : "DIR_RACINE"
+    } ]
+  }, {
+    "contextName" : "QUAL",
+    "repoId" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "parameterList" : [ {
+      "id" : "_CODtBNWBEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Dir"
+    }, {
+      "id" : "_CODtBdWBEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Filename"
+    } ]
+  } ]
+}

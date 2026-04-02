@@ -1,0 +1,25 @@
+{
+  "itemId" : "_qIdmsCz9EfGtV9jpnIFupw",
+  "contextList" : [ {
+    "contextName" : "PRD",
+    "repoId" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_pEMacSxGEfGvBc8YUcfZnw",
+      "name" : "BDD"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_pEMacCxGEfGvBc8YUcfZnw",
+      "name" : "BDD"
+    } ]
+  }, {
+    "contextName" : "QUAL",
+    "repoId" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_pEMacixGEfGvBc8YUcfZnw",
+      "name" : "BDD"
+    } ]
+  } ]
+}

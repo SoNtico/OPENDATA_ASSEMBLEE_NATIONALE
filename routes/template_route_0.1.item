@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_kAcNYC2eEfGauqnVVUcOfw" defaultContext="dev" jobType="Standard">
+  <context xmi:id="_kAcNYS2eEfGauqnVVUcOfw" confirmationNeeded="false" name="prd">
+    <contextParameter xmi:id="_kAcNYi2eEfGauqnVVUcOfw" comment="" name="work_http_consume" prompt="work_http_consume?" promptNeeded="false" type="id_String" value="http://0.0.0.0:8041/assemblee_nationale" internalId="_kwkCwC2eEfGauqnVVUcOfw"/>
+    <contextParameter xmi:id="_kAcNYy2eEfGauqnVVUcOfw" comment="" name="work_queue_cortex" prompt="work_queue_cortex?" promptNeeded="false" type="id_String" value="Q.LOG" internalId="_kwkCwS2eEfGauqnVVUcOfw"/>
+    <contextParameter xmi:id="_kAcNZC2eEfGauqnVVUcOfw" comment="" name="work_queue_dead" prompt="work_queue_dead?" promptNeeded="false" type="id_String" value="Q.DEAD.VOTE" internalId="_kwkCwi2eEfGauqnVVUcOfw"/>
+  </context>
+  <context xmi:id="_kAcNZS2eEfGauqnVVUcOfw" confirmationNeeded="false" name="dev">
+    <contextParameter xmi:id="_kAcNZi2eEfGauqnVVUcOfw" comment="" name="work_http_consume" prompt="work_http_consume?" promptNeeded="false" type="id_String" value="http://0.0.0.0:8041/assemblee_nationale" internalId="_kwkCwy2eEfGauqnVVUcOfw"/>
+    <contextParameter xmi:id="_kAcNZy2eEfGauqnVVUcOfw" comment="" name="work_queue_cortex" prompt="work_queue_cortex?" promptNeeded="false" type="id_String" value="Q.LOG" internalId="_kwkCxC2eEfGauqnVVUcOfw"/>
+    <contextParameter xmi:id="_kAcNaC2eEfGauqnVVUcOfw" comment="" name="work_queue_dead" prompt="work_queue_dead?" promptNeeded="false" type="id_String" value="Q.DEAD.VOTE" internalId="_kwkCxS2eEfGauqnVVUcOfw"/>
+  </context>
+  <context xmi:id="_kAcNaS2eEfGauqnVVUcOfw" confirmationNeeded="false" name="itg">
+    <contextParameter xmi:id="_kAcNai2eEfGauqnVVUcOfw" comment="" name="work_http_consume" prompt="work_http_consume?" promptNeeded="false" type="id_String" value="" internalId="_kwkCxi2eEfGauqnVVUcOfw"/>
+    <contextParameter xmi:id="_kAcNay2eEfGauqnVVUcOfw" comment="" name="work_queue_cortex" prompt="work_queue_cortex?" promptNeeded="false" type="id_String" value="" internalId="_kwkCxy2eEfGauqnVVUcOfw"/>
+    <contextParameter xmi:id="_kAcNbC2eEfGauqnVVUcOfw" comment="" name="work_queue_dead" prompt="work_queue_dead?" promptNeeded="false" type="id_String" value="" internalId="_kwkCyC2eEfGauqnVVUcOfw"/>
+  </context>
+  <parameters xmi:id="_kAcNbS2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcNbi2eEfGauqnVVUcOfw" field="TEXT" name="SCREEN_OFFSET_X" value="192" show="false"/>
+    <elementParameter xmi:id="_kAcNby2eEfGauqnVVUcOfw" field="TEXT" name="SCREEN_OFFSET_Y" value="128" show="false"/>
+    <elementParameter xmi:id="_kAcNcC2eEfGauqnVVUcOfw" field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNcS2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNci2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNcy2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNdC2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNdS2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNdi2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNdy2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNeC2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNeS2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNei2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNey2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNfC2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNfS2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNfi2eEfGauqnVVUcOfw" field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+    <routinesParameter xmi:id="_kAcNfy2eEfGauqnVVUcOfw" id="_DpHiYNSoEe6oBsq6yLTDcw" name="DataOperation"/>
+    <routinesParameter xmi:id="_kAcNgC2eEfGauqnVVUcOfw" id="_DpiZINSoEe6oBsq6yLTDcw" name="Mathematical"/>
+    <routinesParameter xmi:id="_kAcNgS2eEfGauqnVVUcOfw" id="_DpkOUNSoEe6oBsq6yLTDcw" name="Numeric"/>
+    <routinesParameter xmi:id="_kAcNgi2eEfGauqnVVUcOfw" id="_DpmDgNSoEe6oBsq6yLTDcw" name="Relational"/>
+    <routinesParameter xmi:id="_kAcNgy2eEfGauqnVVUcOfw" id="_DpnRoNSoEe6oBsq6yLTDcw" name="StringHandling"/>
+    <routinesParameter xmi:id="_kAcNhC2eEfGauqnVVUcOfw" id="_DppG0NSoEe6oBsq6yLTDcw" name="TalendDataGenerator"/>
+    <routinesParameter xmi:id="_kAcNhS2eEfGauqnVVUcOfw" id="_Dpq8ANSoEe6oBsq6yLTDcw" name="TalendDate"/>
+    <routinesParameter xmi:id="_kAcNhi2eEfGauqnVVUcOfw" id="_Dpt_UNSoEe6oBsq6yLTDcw" name="TalendStringUtil"/>
+    <routinesParameter xmi:id="_kAcNhy2eEfGauqnVVUcOfw" id="_DpsKINSoEe6oBsq6yLTDcw" name="TalendString"/>
+  </parameters>
+  <node xmi:id="_kAcNiC2eEfGauqnVVUcOfw" componentName="cErrorHandler" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="-96">
+    <elementParameter xmi:id="_kAcNiS2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cErrorHandler_1" show="false"/>
+    <elementParameter xmi:id="_kAcNii2eEfGauqnVVUcOfw" field="RADIO" name="ERROR_HANDLER" value="false"/>
+    <elementParameter xmi:id="_kAcNiy2eEfGauqnVVUcOfw" field="RADIO" name="DEAD_LETTER" value="true"/>
+    <elementParameter xmi:id="_kAcNjC2eEfGauqnVVUcOfw" field="RADIO" name="LOG_HANDLER" value="false"/>
+    <elementParameter xmi:id="_kAcNjS2eEfGauqnVVUcOfw" field="TEXT" name="DEAD_LETTER_URI" value="&quot;direct:unknown_error&quot;"/>
+    <elementParameter xmi:id="_kAcNji2eEfGauqnVVUcOfw" field="CHECK" name="USE_MAX_REDELIVERIES" value="false"/>
+    <elementParameter xmi:id="_kAcNjy2eEfGauqnVVUcOfw" field="TEXT" name="MAX_REDELIVERIES" value="0" show="false"/>
+    <elementParameter xmi:id="_kAcNkC2eEfGauqnVVUcOfw" field="CHECK" name="USE_REDELIVERY_DELAY" value="false"/>
+    <elementParameter xmi:id="_kAcNkS2eEfGauqnVVUcOfw" field="TEXT" name="REDELIVERY_DELAY" value="2000" show="false"/>
+    <elementParameter xmi:id="_kAcNki2eEfGauqnVVUcOfw" field="CHECK" name="USE_RETRY_ATTEMP_LOG_LEVEL" value="false"/>
+    <elementParameter xmi:id="_kAcNky2eEfGauqnVVUcOfw" field="CLOSED_LIST" name="RETRY_ATTEMP_LOG_LEVEL" value="WARN" show="false"/>
+    <elementParameter xmi:id="_kAcNlC2eEfGauqnVVUcOfw" field="CHECK" name="ASYNC_DELAYED_REDELIVERY" value="false"/>
+    <elementParameter xmi:id="_kAcNlS2eEfGauqnVVUcOfw" field="CHECK" name="USE_ORIGINAL_MESSAGE" value="false"/>
+    <elementParameter xmi:id="_kAcNli2eEfGauqnVVUcOfw" field="CHECK" name="MORE_CONFIGURATION" value="false"/>
+    <elementParameter xmi:id="_kAcNly2eEfGauqnVVUcOfw" field="MEMO_JAVA" name="CODE" value="/*.setFailureProcessor(new Processor() {&#xA;&#x9;public void process(Exchange exchange) throws Exception {&#xA;&#x9;&#x9;exchange.getIn().setHeader(&quot;errorStrategy&quot;, &quot;deadletter&quot;);&#xA;&#x9;}&#xA;})*/" show="false"/>
+    <elementParameter xmi:id="_kAcNmC2eEfGauqnVVUcOfw" field="CHECK" name="USE_LOG_NAME" value="true" show="false"/>
+    <elementParameter xmi:id="_kAcNmS2eEfGauqnVVUcOfw" field="TEXT" name="LOG_NAME" value="&quot;UncatchedExceptionLogger&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcNmi2eEfGauqnVVUcOfw" field="CHECK" name="USE_LOG_LEVEL" value="true" show="false"/>
+    <elementParameter xmi:id="_kAcNmy2eEfGauqnVVUcOfw" field="CLOSED_LIST" name="LOG_LEVEL" value="ERROR" show="false"/>
+    <elementParameter xmi:id="_kAcNnC2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="Dead Letter Channel"/>
+    <elementParameter xmi:id="_kAcNnS2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcNni2eEfGauqnVVUcOfw" componentName="cDirect" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="-32">
+    <elementParameter xmi:id="_kAcNny2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cDirect_1" show="false"/>
+    <elementParameter xmi:id="_kAcNoC2eEfGauqnVVUcOfw" field="CHECK" name="INPUT_ENDPOINT_NAME" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcNoS2eEfGauqnVVUcOfw" field="ROUTE_COMPONENT_TYPE" name="EXIST_ENDPOINT" value="" show="false"/>
+    <elementParameter xmi:id="_kAcNoi2eEfGauqnVVUcOfw" field="TEXT" name="NAME" value="&quot;unknown_error&quot;"/>
+    <elementParameter xmi:id="_kAcNoy2eEfGauqnVVUcOfw" field="TABLE" name="ADVARGUMENTS" show="false"/>
+    <elementParameter xmi:id="_kAcNpC2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="@unknownError"/>
+    <elementParameter xmi:id="_kAcNpS2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcNpi2eEfGauqnVVUcOfw" componentName="cConfig" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="128" posY="-96">
+    <elementParameter xmi:id="_kAcNpy2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cConfig_1" show="false"/>
+    <elementParameter xmi:id="_kAcNqC2eEfGauqnVVUcOfw" field="MEMO_IMPORT" name="IMPORT" value="import beans.JSONToHeadersBean; &#xA;import java.io.File;&#xA;import java.io.FileWriter;&#xA;import java.io.Writer;&#xA;import java.util.Set;&#xA;import java.util.Iterator;&#xA;import org.apache.commons.lang.StringUtils;&#xA;import org.apache.*;&#xA;import org.postgresql.ds.PGPoolingDataSource;&#xA;"/>
+    <elementParameter xmi:id="_kAcNqS2eEfGauqnVVUcOfw" field="MEMO_JAVA" name="CODE" value="String jobName = camelContext.getName();&#xA;&#xA;Set&lt;String> systemPropertiesNames = context.stringPropertyNames();&#xA;Iterator&lt;String> systemIterator = systemPropertiesNames.iterator();&#xA;&#xA;while(systemIterator.hasNext()) {&#xA;&#x9;String setElement = systemIterator.next();&#xA;&#x9;if (!Relational.ISNULL(System.getenv(setElement))) {&#xA;&#x9;context.put(setElement,System.getenv(setElement));&#xA;&#x9;}&#x9;&#x9;&#x9;&#xA;}&#xA;context.work_http_consume = (String) context.getProperty(&quot;work_http_consume&quot;);&#xA;context.work_queue_cortex = (String) context.getProperty(&quot;work_queue_cortex&quot;);&#xA;context.work_queue_dead = (String) context.getProperty(&quot;work_queue_dead&quot;);"/>
+    <elementParameter xmi:id="_kAcNqi2eEfGauqnVVUcOfw" field="TABLE" name="DRIVER_JAR_SE">
+      <elementValue xmi:id="_kAcNqy2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="camel-sql-2.24.2.jar"/>
+      <elementValue xmi:id="_kAcNrC2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="camel-jetty9-2.24.2.jar"/>
+      <elementValue xmi:id="_kAcNrS2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="camel-spring-2.24.2.jar"/>
+      <elementValue xmi:id="_kAcNri2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="commons-dbcp-1.4.jar"/>
+      <elementValue xmi:id="_kAcNry2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="postgresql-42.2.9.jar"/>
+      <elementValue xmi:id="_kAcNsC2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="hawtbuf-1.11.jar"/>
+    </elementParameter>
+    <elementParameter xmi:id="_kAcNsS2eEfGauqnVVUcOfw" field="TABLE" name="DRIVER_JAR" show="false">
+      <elementValue xmi:id="_kAcNsi2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="commons-lang-2.4.jar"/>
+      <elementValue xmi:id="_kAcNsy2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcNtC2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNtS2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNti2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="camel-jsonpath-2.23.1.jar"/>
+      <elementValue xmi:id="_kAcNty2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcNuC2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNuS2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNui2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="json-path-2.1.0.jar"/>
+      <elementValue xmi:id="_kAcNuy2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcNvC2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNvS2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNvi2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="asm-2.2.jar"/>
+      <elementValue xmi:id="_kAcNvy2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcNwC2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNwS2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNwi2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="json-smart-2.2.1.jar"/>
+      <elementValue xmi:id="_kAcNwy2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcNxC2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNxS2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNxi2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="accessors-smart-1.1.jar"/>
+      <elementValue xmi:id="_kAcNxy2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcNyC2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNyS2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNyi2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="camel-xmljson-alldep-2.23.1.jar"/>
+      <elementValue xmi:id="_kAcNyy2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcNzC2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNzS2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcNzi2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="mvn:org.talend.libraries/json-lib-2.4.1-talend/2.23.1/jar"/>
+      <elementValue xmi:id="_kAcNzy2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcN0C2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcN0S2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcN0i2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="mvn:org.talend.libraries/camel-xmljson-2.23.1/2.23.1/jar"/>
+      <elementValue xmi:id="_kAcN0y2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcN1C2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value="2.23.1"/>
+      <elementValue xmi:id="_kAcN1S2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcN1i2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="mvn:org.talend.libraries/ezmorph-1.0.6/1.2.5.osgi/jar"/>
+      <elementValue xmi:id="_kAcN1y2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcN2C2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcN2S2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcN2i2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="mvn:org.talend.libraries/xom-1.2.5/1.2.5.osgi/jar"/>
+      <elementValue xmi:id="_kAcN2y2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcN3C2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value="1.2.5.osgi"/>
+      <elementValue xmi:id="_kAcN3S2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcN3i2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="camel-juel-alldep-2.23.1.jar"/>
+      <elementValue xmi:id="_kAcN3y2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcN4C2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcN4S2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcN4i2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="hawtbuf-1.10.jar"/>
+      <elementValue xmi:id="_kAcN4y2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcN5C2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcN5S2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+      <elementValue xmi:id="_kAcN5i2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="commons-codec-1.7.jar"/>
+      <elementValue xmi:id="_kAcN5y2eEfGauqnVVUcOfw" elementRef="JAR_PATH" value=""/>
+      <elementValue xmi:id="_kAcN6C2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_VERSION" value=""/>
+      <elementValue xmi:id="_kAcN6S2eEfGauqnVVUcOfw" elementRef="JAR_NEXUS_PRE_VERSION" value=""/>
+    </elementParameter>
+    <elementParameter xmi:id="_kAcN6i2eEfGauqnVVUcOfw" field="LABEL" name="WARNING" value="*Note: External JARs will not be embedded in OSGi bundle by default, to configure it please edit Route Manifest"/>
+    <elementParameter xmi:id="_kAcN6y2eEfGauqnVVUcOfw" field="CHECK" name="USE_MDC_LOGGING" value="false"/>
+    <elementParameter xmi:id="_kAcN7C2eEfGauqnVVUcOfw" field="CHECK_NEXUS_BUTTON" name="CHECK_OPTION" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcN7S2eEfGauqnVVUcOfw" field="SYNC_NEXUS_BUTTON" name="SYNC_OPTION" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcN7i2eEfGauqnVVUcOfw" field="TABLE" name="NEED_UPDATE_LIST" show="false"/>
+    <elementParameter xmi:id="_kAcN7y2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="config"/>
+    <elementParameter xmi:id="_kAcN8C2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcN8S2eEfGauqnVVUcOfw" componentName="cSetHeader" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="128" posY="-32">
+    <elementParameter xmi:id="_kAcN8i2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cSetHeader_1" show="false"/>
+    <elementParameter xmi:id="_kAcN8y2eEfGauqnVVUcOfw" field="TABLE" name="VALUES">
+      <elementValue xmi:id="_kAcN9C2eEfGauqnVVUcOfw" elementRef="NAME" value="&quot;error&quot;"/>
+      <elementValue xmi:id="_kAcN9S2eEfGauqnVVUcOfw" elementRef="LANGUAGE" value="simple"/>
+      <elementValue xmi:id="_kAcN9i2eEfGauqnVVUcOfw" elementRef="EXPRESSION" value="&quot;${exception.class} occured in &quot; + jobName + &quot; : ${exception.localizedMessage}&quot;"/>
+      <elementValue xmi:id="_kAcN9y2eEfGauqnVVUcOfw" elementRef="NAME" value="&quot;errorClass&quot;"/>
+      <elementValue xmi:id="_kAcN-C2eEfGauqnVVUcOfw" elementRef="LANGUAGE" value="simple"/>
+      <elementValue xmi:id="_kAcN-S2eEfGauqnVVUcOfw" elementRef="EXPRESSION" value="&quot;${exception.class}&quot;"/>
+    </elementParameter>
+    <elementParameter xmi:id="_kAcN-i2eEfGauqnVVUcOfw" field="CHECK" name="USE_NAMESPACES" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcN-y2eEfGauqnVVUcOfw" field="TABLE" name="NAMESPACES" show="false"/>
+    <elementParameter xmi:id="_kAcN_C2eEfGauqnVVUcOfw" field="LABEL" name="WARNING" value="*Note: For Bean Language, the Expression should a class qualified name without Quotes.&#xA;*Note: For None Language, the Value should be a full expression, instead of a plain Text.&#xA;*Note: For XPath Language, the Namespaces will be used automatically if it's checked." show="false"/>
+    <elementParameter xmi:id="_kAcN_S2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="Error Description"/>
+    <elementParameter xmi:id="_kAcN_i2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcN_y2eEfGauqnVVUcOfw" componentName="cDirect" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="32">
+    <elementParameter xmi:id="_kAcOAC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cDirect_2" show="false"/>
+    <elementParameter xmi:id="_kAcOAS2eEfGauqnVVUcOfw" field="CHECK" name="INPUT_ENDPOINT_NAME" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcOAi2eEfGauqnVVUcOfw" field="ROUTE_COMPONENT_TYPE" name="EXIST_ENDPOINT" value="" show="false"/>
+    <elementParameter xmi:id="_kAcOAy2eEfGauqnVVUcOfw" field="TEXT" name="NAME" value="&quot;customErrorHandling&quot;"/>
+    <elementParameter xmi:id="_kAcOBC2eEfGauqnVVUcOfw" field="TABLE" name="ADVARGUMENTS" show="false"/>
+    <elementParameter xmi:id="_kAcOBS2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="@customErrorHandling"/>
+    <elementParameter xmi:id="_kAcOBi2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcOBy2eEfGauqnVVUcOfw" componentName="cSetHeader" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="288" posY="32">
+    <elementParameter xmi:id="_kAcOCC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cSetHeader_2" show="false"/>
+    <elementParameter xmi:id="_kAcOCS2eEfGauqnVVUcOfw" field="TABLE" name="VALUES">
+      <elementValue xmi:id="_kAcOCi2eEfGauqnVVUcOfw" elementRef="NAME" value="&quot;businessStatus&quot;"/>
+      <elementValue xmi:id="_kAcOCy2eEfGauqnVVUcOfw" elementRef="LANGUAGE" value="constant"/>
+      <elementValue xmi:id="_kAcODC2eEfGauqnVVUcOfw" elementRef="EXPRESSION" value="&quot;ERROR&quot;"/>
+    </elementParameter>
+    <elementParameter xmi:id="_kAcODS2eEfGauqnVVUcOfw" field="CHECK" name="USE_NAMESPACES" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcODi2eEfGauqnVVUcOfw" field="TABLE" name="NAMESPACES" show="false"/>
+    <elementParameter xmi:id="_kAcODy2eEfGauqnVVUcOfw" field="LABEL" name="WARNING" value="*Note: For Bean Language, the Expression should be a qualified class name without quotes.&#xA;*Note: For None Language, the Value should be a full expression, instead of a plain text.&#xA;*Note: For XPath Language, the Namespaces will be used automatically if it's checked." show="false"/>
+    <elementParameter xmi:id="_kAcOEC2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="Cortex KO"/>
+    <elementParameter xmi:id="_kAcOES2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcOEi2eEfGauqnVVUcOfw" componentName="cDirect" componentVersion="0.1" offsetLabelX="-3" offsetLabelY="-3" posX="768" posY="-32">
+    <elementParameter xmi:id="_kAcOEy2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cDirect_3" show="false"/>
+    <elementParameter xmi:id="_kAcOFC2eEfGauqnVVUcOfw" field="CHECK" name="INPUT_ENDPOINT_NAME" value="false"/>
+    <elementParameter xmi:id="_kAcOFS2eEfGauqnVVUcOfw" field="ROUTE_COMPONENT_TYPE" name="EXIST_ENDPOINT" value="cDirect_2"/>
+    <elementParameter xmi:id="_kAcOFi2eEfGauqnVVUcOfw" field="TEXT" name="NAME" value="&quot;customErrorHandling&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOFy2eEfGauqnVVUcOfw" field="TABLE" name="ADVARGUMENTS" show="false"/>
+    <elementParameter xmi:id="_kAcOGC2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="@customErrorHandling"/>
+    <elementParameter xmi:id="_kAcOGS2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcOGi2eEfGauqnVVUcOfw" componentName="cDirect" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="768" posY="32">
+    <elementParameter xmi:id="_kAcOGy2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cDirect_4" show="false"/>
+    <elementParameter xmi:id="_kAcOHC2eEfGauqnVVUcOfw" field="CHECK" name="INPUT_ENDPOINT_NAME" value="false"/>
+    <elementParameter xmi:id="_kAcOHS2eEfGauqnVVUcOfw" field="ROUTE_COMPONENT_TYPE" name="EXIST_ENDPOINT" value="cDirect_5"/>
+    <elementParameter xmi:id="_kAcOHi2eEfGauqnVVUcOfw" field="TEXT" name="NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOHy2eEfGauqnVVUcOfw" field="TABLE" name="ADVARGUMENTS" show="false"/>
+    <elementParameter xmi:id="_kAcOIC2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="@toCortex"/>
+    <elementParameter xmi:id="_kAcOIS2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcOIi2eEfGauqnVVUcOfw" componentName="cDirect" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="384">
+    <elementParameter xmi:id="_kAcOIy2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cDirect_5" show="false"/>
+    <elementParameter xmi:id="_kAcOJC2eEfGauqnVVUcOfw" field="CHECK" name="INPUT_ENDPOINT_NAME" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcOJS2eEfGauqnVVUcOfw" field="ROUTE_COMPONENT_TYPE" name="EXIST_ENDPOINT" value="" show="false"/>
+    <elementParameter xmi:id="_kAcOJi2eEfGauqnVVUcOfw" field="TEXT" name="NAME" value="&quot;toCortex&quot;"/>
+    <elementParameter xmi:id="_kAcOJy2eEfGauqnVVUcOfw" field="TABLE" name="ADVARGUMENTS" show="false"/>
+    <elementParameter xmi:id="_kAcOKC2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="@toCortex"/>
+    <elementParameter xmi:id="_kAcOKS2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcOKi2eEfGauqnVVUcOfw" componentName="cSetHeader" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="448" posY="384">
+    <elementParameter xmi:id="_kAcOKy2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cSetHeader_4" show="false"/>
+    <elementParameter xmi:id="_kAcOLC2eEfGauqnVVUcOfw" field="TABLE" name="VALUES">
+      <elementValue xmi:id="_kAcOLS2eEfGauqnVVUcOfw" elementRef="NAME" value="&quot;businessEndDate&quot;"/>
+      <elementValue xmi:id="_kAcOLi2eEfGauqnVVUcOfw" elementRef="LANGUAGE" value="simple"/>
+      <elementValue xmi:id="_kAcOLy2eEfGauqnVVUcOfw" elementRef="EXPRESSION" value="&quot;${date:now:yyyy-MM-dd'T'HH:mm:ss.SSSZ}&quot;"/>
+    </elementParameter>
+    <elementParameter xmi:id="_kAcOMC2eEfGauqnVVUcOfw" field="CHECK" name="USE_NAMESPACES" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcOMS2eEfGauqnVVUcOfw" field="TABLE" name="NAMESPACES" show="false"/>
+    <elementParameter xmi:id="_kAcOMi2eEfGauqnVVUcOfw" field="LABEL" name="WARNING" value="*Note: For Bean Language, the Expression should be a qualified class name without quotes.&#xA;*Note: For None Language, the Value should be a full expression, instead of a plain text.&#xA;*Note: For XPath Language, the Namespaces will be used automatically if it's checked." show="false"/>
+    <elementParameter xmi:id="_kAcOMy2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="Cortex"/>
+    <elementParameter xmi:id="_kAcONC2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcONS2eEfGauqnVVUcOfw" componentName="cMessagingEndpoint" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="768" posY="384">
+    <elementParameter xmi:id="_kAcONi2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cMessagingEndpoint_2" show="false"/>
+    <elementParameter xmi:id="_kAcONy2eEfGauqnVVUcOfw" field="TEXT" name="URI" value="&quot;jms:queue:&quot; +context.work_queue_cortex + &quot;?connectionFactory=jmsFactory&amp;requestTimeout=10000&amp;disableReplyTo=true&quot;"/>
+    <elementParameter xmi:id="_kAcOOC2eEfGauqnVVUcOfw" field="TABLE" name="HOTLIBS">
+      <elementValue xmi:id="_kAcOOS2eEfGauqnVVUcOfw" elementRef="LIBPATH" value="JMS"/>
+    </elementParameter>
+    <elementParameter xmi:id="_kAcOOi2eEfGauqnVVUcOfw" field="CHECK" name="USE_CUSTOM_COMPONENT" value="false"/>
+    <elementParameter xmi:id="_kAcOOy2eEfGauqnVVUcOfw" field="MODULE_LIST" name="LIBRARY" value="" show="false"/>
+    <elementParameter xmi:id="_kAcOPC2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="CORTEX"/>
+    <elementParameter xmi:id="_kAcOPS2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcOPi2eEfGauqnVVUcOfw" componentName="cMessagingEndpoint" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="128" posY="32">
+    <elementParameter xmi:id="_kAcOPy2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cMessagingEndpoint_3" show="false"/>
+    <elementParameter xmi:id="_kAcOQC2eEfGauqnVVUcOfw" field="TEXT" name="URI" value="&quot;jms:queue:&quot; +context.work_queue_dead + &quot;?connectionFactory=jmsFactory&amp;requestTimeout=10000&amp;disableReplyTo=true&quot;"/>
+    <elementParameter xmi:id="_kAcOQS2eEfGauqnVVUcOfw" field="TABLE" name="HOTLIBS">
+      <elementValue xmi:id="_kAcOQi2eEfGauqnVVUcOfw" elementRef="LIBPATH" value="JMS"/>
+    </elementParameter>
+    <elementParameter xmi:id="_kAcOQy2eEfGauqnVVUcOfw" field="CHECK" name="USE_CUSTOM_COMPONENT" value="false"/>
+    <elementParameter xmi:id="_kAcORC2eEfGauqnVVUcOfw" field="MODULE_LIST" name="LIBRARY" value="" show="false"/>
+    <elementParameter xmi:id="_kAcORS2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="Q.DEAD"/>
+    <elementParameter xmi:id="_kAcORi2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcORy2eEfGauqnVVUcOfw" componentName="cMQConnectionFactory" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="288" posY="-96">
+    <elementParameter xmi:id="_kAcOSC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cMQConnectionFactory_1" show="false"/>
+    <elementParameter xmi:id="_kAcOSS2eEfGauqnVVUcOfw" field="CLOSED_LIST" name="MQ_TYPE" value="ActiveMQ"/>
+    <elementParameter xmi:id="_kAcOSi2eEfGauqnVVUcOfw" field="CHECK" name="USE_TRANSACTION" value="false"/>
+    <elementParameter xmi:id="_kAcOSy2eEfGauqnVVUcOfw" field="TEXT" name="AMQ_BROKER_URI" value="&quot;tcp://localhost:61616&quot;"/>
+    <elementParameter xmi:id="_kAcOTC2eEfGauqnVVUcOfw" field="CHECK" name="IS_AMQ_HTTP_BROKER" value="false"/>
+    <elementParameter xmi:id="_kAcOTS2eEfGauqnVVUcOfw" field="CHECK" name="AMQ_POOL" value="false"/>
+    <elementParameter xmi:id="_kAcOTi2eEfGauqnVVUcOfw" field="TEXT" name="AMQ_POOL_MAX_CONNECTIONS" value="1" show="false"/>
+    <elementParameter xmi:id="_kAcOTy2eEfGauqnVVUcOfw" field="TEXT" name="AMQ_POOL_MAX_ACTIVE" value="500" show="false"/>
+    <elementParameter xmi:id="_kAcOUC2eEfGauqnVVUcOfw" field="TEXT" name="AMQ_POOL_IDLE_TIMEOUT" value="30000" show="false"/>
+    <elementParameter xmi:id="_kAcOUS2eEfGauqnVVUcOfw" field="TEXT" name="AMQ_POOL_EXPIRY_TIMEOUT" value="60000" show="false"/>
+    <elementParameter xmi:id="_kAcOUi2eEfGauqnVVUcOfw" field="CHECK" name="AMQ_AUTH" value="false"/>
+    <elementParameter xmi:id="_kAcOUy2eEfGauqnVVUcOfw" field="TEXT" name="AMQ_USERNAME" value="&quot;admin&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOVC2eEfGauqnVVUcOfw" field="PASSWORD" name="AMQ_PASSWORD" value="enc:system.encryption.key.v1:DpdE8ynEYmECMLQHGFwP5VfsZwOSvuMcmlFi9Xv53esX8cU=" show="false"/>
+    <elementParameter xmi:id="_kAcOVS2eEfGauqnVVUcOfw" field="CHECK" name="AMQ_USE_RETROACTIVE_CONSUMER" value="false"/>
+    <elementParameter xmi:id="_kAcOVi2eEfGauqnVVUcOfw" field="TEXT" name="WQM_SEVER" value="&quot;localhost&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOVy2eEfGauqnVVUcOfw" field="TEXT" name="WMQ_PORT" value="1414" show="false"/>
+    <elementParameter xmi:id="_kAcOWC2eEfGauqnVVUcOfw" field="CLOSED_LIST" name="WMQ_TRANSPORT_TYPE" value="1" show="false"/>
+    <elementParameter xmi:id="_kAcOWS2eEfGauqnVVUcOfw" field="TEXT" name="WMQ_QUEUE_MANAGER" value="&quot;mq.queue.manager&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOWi2eEfGauqnVVUcOfw" field="TEXT" name="WMQ_CHANNEL" value="&quot;SYSTEM.DEF.SVRCONN&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOWy2eEfGauqnVVUcOfw" field="CHECK" name="WMQ_AUTH" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcOXC2eEfGauqnVVUcOfw" field="TEXT" name="WMQ_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOXS2eEfGauqnVVUcOfw" field="PASSWORD" name="WMQ_PASSWORD" value="enc:system.encryption.key.v1:PBF36+srBqnokJjADy8RpKip0f/q4wWi791E92p7" show="false"/>
+    <elementParameter xmi:id="_kAcOXi2eEfGauqnVVUcOfw" field="TABLE" name="WMQ_DRIVER_JAR" show="false"/>
+    <elementParameter xmi:id="_kAcOXy2eEfGauqnVVUcOfw" field="TEXT" name="WMQ_N_SEVER" value="&quot;localhost&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOYC2eEfGauqnVVUcOfw" field="TEXT" name="WMQ_N_PORT" value="&quot;1414&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOYS2eEfGauqnVVUcOfw" field="TEXT" name="WMQ_N_CHANNEL" value="&quot;channel.name&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOYi2eEfGauqnVVUcOfw" field="TEXT" name="WMQ_N_NAME" value="&quot;default&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOYy2eEfGauqnVVUcOfw" field="CHECK" name="WMQ_N_AUTH" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcOZC2eEfGauqnVVUcOfw" field="TEXT" name="WMQ_N_CCSID" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOZS2eEfGauqnVVUcOfw" field="TEXT" name="WMQ_N_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOZi2eEfGauqnVVUcOfw" field="PASSWORD" name="WMQ_N_PASSWORD" value="enc:system.encryption.key.v1:IDeoLCDxkITzBOqi+AmhH2bV2SWbfvAPLIZjCs/U" show="false"/>
+    <elementParameter xmi:id="_kAcOZy2eEfGauqnVVUcOfw" field="TABLE" name="WMQ_N_DRIVER_JAR" show="false"/>
+    <elementParameter xmi:id="_kAcOaC2eEfGauqnVVUcOfw" field="TEXT" name="AMQP_BROKER_URI" value="&quot;localhost&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOaS2eEfGauqnVVUcOfw" field="TEXT" name="AMQP_PORT" value="&quot;5672&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOai2eEfGauqnVVUcOfw" field="CHECK" name="AMQP_SSL" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcOay2eEfGauqnVVUcOfw" field="CHECK" name="AMQP_USE_AUTH" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcObC2eEfGauqnVVUcOfw" field="TEXT" name="AMQP_USERNAME" value="&quot;guest&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcObS2eEfGauqnVVUcOfw" field="PASSWORD" name="AMQP_PASSWORD" value="enc:system.encryption.key.v1:P5z1cJCNJFWRrZjQdSj57ZZ0mqhZf9bqj2G+iVsCdLKcPzY=" show="false"/>
+    <elementParameter xmi:id="_kAcObi2eEfGauqnVVUcOfw" field="TEXT" name="MQTT_HOST" value="&quot;127.0.0.1&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOby2eEfGauqnVVUcOfw" field="TEXT" name="MQTT_PORT" value="1883" show="false"/>
+    <elementParameter xmi:id="_kAcOcC2eEfGauqnVVUcOfw" field="CHECK" name="MQTT_SSL" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcOcS2eEfGauqnVVUcOfw" field="FILE" name="MQTT_SSL_TRUST_STORE" value="" show="false"/>
+    <elementParameter xmi:id="_kAcOci2eEfGauqnVVUcOfw" field="PASSWORD" name="MQTT_SSL_TRUST_STORE_PASSWORD" value="" show="false"/>
+    <elementParameter xmi:id="_kAcOcy2eEfGauqnVVUcOfw" field="FILE" name="MQTT_SSL_KEY_STORE" value="" show="false"/>
+    <elementParameter xmi:id="_kAcOdC2eEfGauqnVVUcOfw" field="PASSWORD" name="MQTT_SSL_KEY_STORE_PASSWORD" value="" show="false"/>
+    <elementParameter xmi:id="_kAcOdS2eEfGauqnVVUcOfw" field="TEXT" name="MQTT_CONNECT_ATTEMPTS" value="-1" show="false"/>
+    <elementParameter xmi:id="_kAcOdi2eEfGauqnVVUcOfw" field="TEXT" name="MQTT_RECONNECT_ATTEMPTS" value="-1" show="false"/>
+    <elementParameter xmi:id="_kAcOdy2eEfGauqnVVUcOfw" field="TEXT" name="MQTT_RECONNECT_DELAY" value="10" show="false"/>
+    <elementParameter xmi:id="_kAcOeC2eEfGauqnVVUcOfw" field="CLOSED_LIST" name="MQTT_QOS" value="0" show="false"/>
+    <elementParameter xmi:id="_kAcOeS2eEfGauqnVVUcOfw" field="TEXT" name="MQTT_CONNECT_WAIT_IN_SECONDS" value="10" show="false"/>
+    <elementParameter xmi:id="_kAcOei2eEfGauqnVVUcOfw" field="TEXT" name="MQTT_DISCONNECT_WAIT_IN_SECONDS" value="5" show="false"/>
+    <elementParameter xmi:id="_kAcOey2eEfGauqnVVUcOfw" field="TEXT" name="MQTT_SEND_WAIT_IN_SECONDS" value="5" show="false"/>
+    <elementParameter xmi:id="_kAcOfC2eEfGauqnVVUcOfw" field="MEMO_JAVA" name="OTHER_CODE" value="String url = context.AMQ_url;&#xA;&#xA;/* Dont modify below */&#xA;javax.jms.ConnectionFactory cf = null;&#xA;if (StringUtils.isBlank(context.AMQ_login) || StringUtils.isBlank(context.AMQ_password)) {&#xA;&#x9;cf = new org.apache.activemq.ActiveMQConnectionFactory(url);&#xA;} else {&#xA;&#x9;cf = new org.apache.activemq.ActiveMQConnectionFactory(context.AMQ_login, routines.system.PasswordEncryptUtil.decryptPassword(context.AMQ_password), url);&#xA;}&#xA;org.apache.activemq.pool.PooledConnectionFactory pcf = new org.apache.activemq.pool.PooledConnectionFactory();&#xA;pcf.setConnectionFactory(cf);&#xA;pcf.setExpiryTimeout(context.AMQ_expiryTimeout);&#xA;pcf.setIdleTimeout(context.AMQ_idleTimeout);&#xA;pcf.setMaxConnections(context.AMQ_maxConnections);&#xA;pcf.setMaximumActiveSessionPerConnection(context.AMQ_maxActiveSessions);&#xA;jmsConnectionFactory = pcf;" show="false"/>
+    <elementParameter xmi:id="_kAcOfS2eEfGauqnVVUcOfw" field="TABLE" name="OTHER_DRIVER_JAR" show="false">
+      <elementValue xmi:id="_kAcOfi2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="commons-pool-1.6.jar"/>
+      <elementValue xmi:id="_kAcOfy2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="activemq-broker-5.15.9.jar"/>
+      <elementValue xmi:id="_kAcOgC2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="activemq-camel-5.15.9.jar"/>
+      <elementValue xmi:id="_kAcOgS2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="activemq-client-5.15.9.jar"/>
+      <elementValue xmi:id="_kAcOgi2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="activemq-jms-pool-5.15.9.jar"/>
+      <elementValue xmi:id="_kAcOgy2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="activemq-pool-5.15.9.jar"/>
+      <elementValue xmi:id="_kAcOhC2eEfGauqnVVUcOfw" elementRef="JAR_NAME" value="management-api-1.1-rev-1.jar"/>
+    </elementParameter>
+    <elementParameter xmi:id="_kAcOhS2eEfGauqnVVUcOfw" field="CHECK" name="MQTT_AUTH" value="false" show="false"/>
+    <elementParameter xmi:id="_kAcOhi2eEfGauqnVVUcOfw" field="TEXT" name="MQTT_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_kAcOhy2eEfGauqnVVUcOfw" field="PASSWORD" name="MQTT_PASSWORD" value="enc:system.encryption.key.v1:IyXoetQ+oW+gJGEt360hNOmWl7u94bx3F4qY6wEr" show="false"/>
+    <elementParameter xmi:id="_kAcOiC2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="AMQ"/>
+    <elementParameter xmi:id="_kAcOiS2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_kAcOii2eEfGauqnVVUcOfw" componentName="cBeanRegister" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="448" posY="-96">
+    <elementParameter xmi:id="_kAcOiy2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cBeanRegister_1" show="false"/>
+    <elementParameter xmi:id="_kAcOjC2eEfGauqnVVUcOfw" field="TEXT" name="ID" value="&quot;JSONToHeadersBean&quot;"/>
+    <elementParameter xmi:id="_kAcOjS2eEfGauqnVVUcOfw" field="RADIO" name="SIMPLE_CONFIG" value="true"/>
+    <elementParameter xmi:id="_kAcOji2eEfGauqnVVUcOfw" field="RADIO" name="CONFIG_BY_CODE" value="false"/>
+    <elementParameter xmi:id="_kAcOjy2eEfGauqnVVUcOfw" field="TEXT" name="CLASS_QUALIFIED_NAME" value="beans.JSONToHeadersBean"/>
+    <elementParameter xmi:id="_kAcOkC2eEfGauqnVVUcOfw" field="CHECK" name="SPECIFY_ARGUMENTS" value="false"/>
+    <elementParameter xmi:id="_kAcOkS2eEfGauqnVVUcOfw" field="TABLE" name="ARGUMENTS" show="false"/>
+    <elementParameter xmi:id="_kAcOki2eEfGauqnVVUcOfw" field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;" show="false"/>
+    <elementParameter xmi:id="_kAcOky2eEfGauqnVVUcOfw" field="LABEL" name="NOTE" value="Note: Provide own codes to specify *beanInstance* variable" show="false"/>
+    <elementParameter xmi:id="_kAcOlC2eEfGauqnVVUcOfw" field="MEMO_JAVA" name="CODE" value="// beanInstance = ....;" show="false"/>
+    <elementParameter xmi:id="_kAcOlS2eEfGauqnVVUcOfw" field="TEXT" name="LABEL" value="JSONToHeadersBean"/>
+    <elementParameter xmi:id="_kAcOli2eEfGauqnVVUcOfw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <connection xmi:id="_kAcOly2eEfGauqnVVUcOfw" connectorName="ROUTE" label="route12" lineStyle="14" metaname="cDirect_1" offsetLabelX="0" offsetLabelY="0" source="cDirect_1" target="cSetHeader_1">
+    <elementParameter xmi:id="_kAcOmC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="route12" show="false"/>
+  </connection>
+  <connection xmi:id="_kAcOmS2eEfGauqnVVUcOfw" connectorName="ROUTE" label="route1" lineStyle="14" metaname="cSetHeader_1" offsetLabelX="0" offsetLabelY="0" source="cSetHeader_1" target="cDirect_3">
+    <elementParameter xmi:id="_kAcOmi2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="route1" show="false"/>
+  </connection>
+  <connection xmi:id="_kAcOmy2eEfGauqnVVUcOfw" connectorName="ROUTE" label="route4" lineStyle="14" metaname="cDirect_2" offsetLabelX="0" offsetLabelY="0" source="cDirect_2" target="cMessagingEndpoint_3">
+    <elementParameter xmi:id="_kAcOnC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="route4" show="false"/>
+  </connection>
+  <connection xmi:id="_kAcOnS2eEfGauqnVVUcOfw" connectorName="ROUTE" label="route23" lineStyle="14" metaname="cSetHeader_2" offsetLabelX="0" offsetLabelY="0" source="cSetHeader_2" target="cDirect_4">
+    <elementParameter xmi:id="_kAcOni2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="route23" show="false"/>
+  </connection>
+  <connection xmi:id="_kAcOny2eEfGauqnVVUcOfw" connectorName="ROUTE" label="route2" lineStyle="14" metaname="cDirect_5" offsetLabelX="0" offsetLabelY="0" source="cDirect_5" target="cSetHeader_4">
+    <elementParameter xmi:id="_kAcOoC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="route2" show="false"/>
+  </connection>
+  <connection xmi:id="_kAcOoS2eEfGauqnVVUcOfw" connectorName="ROUTE" label="route6" lineStyle="14" metaname="cSetHeader_4" offsetLabelX="0" offsetLabelY="0" source="cSetHeader_4" target="cMessagingEndpoint_2">
+    <elementParameter xmi:id="_kAcOoi2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="route6" show="false"/>
+  </connection>
+  <connection xmi:id="_kAcOoy2eEfGauqnVVUcOfw" connectorName="ROUTE" label="route8" lineStyle="14" metaname="cMessagingEndpoint_3" offsetLabelX="0" offsetLabelY="0" source="cMessagingEndpoint_3" target="cSetHeader_2">
+    <elementParameter xmi:id="_kAcOpC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="route8" show="false"/>
+  </connection>
+  <note xmi:id="_kAcOpS2eEfGauqnVVUcOfw" opaque="true" posX="-192" posY="-128" sizeHeight="288" sizeWidth="1088" text=""/>
+  <note xmi:id="_kAcOpi2eEfGauqnVVUcOfw" opaque="true" posX="-128" posY="352" sizeHeight="96" sizeWidth="960" text=""/>
+  <subjob xmi:id="_kAcOpy2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcOqC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cErrorHandler_1" show="false"/>
+    <elementParameter xmi:id="_kAcOqS2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcOqi2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcOqy2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcOrC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cDirect_1" show="false"/>
+    <elementParameter xmi:id="_kAcOrS2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcOri2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcOry2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcOsC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cConfig_1" show="false"/>
+    <elementParameter xmi:id="_kAcOsS2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcOsi2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcOsy2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcOtC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cSetHeader_1" show="false"/>
+    <elementParameter xmi:id="_kAcOtS2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcOti2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcOty2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcOuC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cDirect_2" show="false"/>
+    <elementParameter xmi:id="_kAcOuS2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcOui2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcOuy2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcOvC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cSetHeader_2" show="false"/>
+    <elementParameter xmi:id="_kAcOvS2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcOvi2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcOvy2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcOwC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cDirect_3" show="false"/>
+    <elementParameter xmi:id="_kAcOwS2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcOwi2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcOwy2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcOxC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cDirect_4" show="false"/>
+    <elementParameter xmi:id="_kAcOxS2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcOxi2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcOxy2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcOyC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cDirect_5" show="false"/>
+    <elementParameter xmi:id="_kAcOyS2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcOyi2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcOyy2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcOzC2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cSetHeader_4" show="false"/>
+    <elementParameter xmi:id="_kAcOzS2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcOzi2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcOzy2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcO0C2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cMessagingEndpoint_2" show="false"/>
+    <elementParameter xmi:id="_kAcO0S2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcO0i2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcO0y2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcO1C2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cMessagingEndpoint_3" show="false"/>
+    <elementParameter xmi:id="_kAcO1S2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcO1i2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcO1y2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcO2C2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cMQConnectionFactory_1" show="false"/>
+    <elementParameter xmi:id="_kAcO2S2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcO2i2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_kAcO2y2eEfGauqnVVUcOfw">
+    <elementParameter xmi:id="_kAcO3C2eEfGauqnVVUcOfw" field="TEXT" name="UNIQUE_NAME" value="cBeanRegister_1" show="false"/>
+    <elementParameter xmi:id="_kAcO3S2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_kAcO3i2eEfGauqnVVUcOfw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+</talendfile:ProcessType>

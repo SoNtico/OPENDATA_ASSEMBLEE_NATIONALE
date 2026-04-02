@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_t16vMNWAEe6ULJNqAYJ87Q" confirmationNeeded="false" name="DEV">
+    <contextParameter xmi:id="_t16vMdWAEe6ULJNqAYJ87Q" comment="" name="P_VAR_LOG_Dir" prompt="P_VAR_LOG_Dir?" promptNeeded="false" type="id_String" value="C:/workspace_talend/log/"/>
+    <contextParameter xmi:id="_BLSocNWBEe6ULJNqAYJ87Q" comment="" name="P_VAR_LOG_Filename" prompt="P_VAR_LOG_Filename?" promptNeeded="false" type="id_String" value="log_catcher.csv"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_CODtANWBEe6ULJNqAYJ87Q" confirmationNeeded="false" name="PRD">
+    <contextParameter xmi:id="_CODtAdWBEe6ULJNqAYJ87Q" comment="" name="P_VAR_LOG_Dir" prompt="P_VAR_LOG_Dir?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_CODtAtWBEe6ULJNqAYJ87Q" comment="" name="P_VAR_LOG_Filename" prompt="P_VAR_LOG_Filename?" promptNeeded="false" type="id_String" value=""/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_CODtA9WBEe6ULJNqAYJ87Q" confirmationNeeded="false" name="QUAL">
+    <contextParameter xmi:id="_CODtBNWBEe6ULJNqAYJ87Q" comment="" name="P_VAR_LOG_Dir" prompt="P_VAR_LOG_Dir?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_CODtBdWBEe6ULJNqAYJ87Q" comment="" name="P_VAR_LOG_Filename" prompt="P_VAR_LOG_Filename?" promptNeeded="false" type="id_String" value=""/>
+  </talendfile:ContextType>
+</xmi:XMI>

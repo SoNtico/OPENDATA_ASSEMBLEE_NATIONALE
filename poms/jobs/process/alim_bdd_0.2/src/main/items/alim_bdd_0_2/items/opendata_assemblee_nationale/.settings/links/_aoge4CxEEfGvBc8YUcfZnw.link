@@ -1,0 +1,252 @@
+{
+  "itemId" : "_aoge4CxEEfGvBc8YUcfZnw",
+  "contextList" : [ {
+    "contextName" : "PRD",
+    "repoId" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_pEMacSxGEfGvBc8YUcfZnw",
+      "name" : "BDD"
+    } ]
+  }, {
+    "contextName" : "PRD",
+    "repoId" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_K18i4yw1EfGvBc8YUcfZnw",
+      "name" : "DIR_RACINE"
+    } ]
+  }, {
+    "contextName" : "PRD",
+    "repoId" : "_XEKKMCxLEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_XE5KBCxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_Encoding"
+    }, {
+      "id" : "_XE5KASxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_FieldSeparator"
+    }, {
+      "id" : "_XE5KAyxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_File"
+    }, {
+      "id" : "_XE5KBSxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_Header"
+    }, {
+      "id" : "_XE5KAixLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_RowSeparator"
+    } ]
+  }, {
+    "contextName" : "PRD",
+    "repoId" : "_H-0YMCxKEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_H_cqVCxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_Encoding"
+    }, {
+      "id" : "_H_cqUSxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_FieldSeparator"
+    }, {
+      "id" : "_H_cqUyxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_File"
+    }, {
+      "id" : "_H_cqVSxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_Header"
+    }, {
+      "id" : "_H_cqUixKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_RowSeparator"
+    } ]
+  }, {
+    "contextName" : "PRD",
+    "repoId" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "parameterList" : [ {
+      "id" : "_CODtAdWBEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Dir"
+    }, {
+      "id" : "_CODtAtWBEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Filename"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_pEMacCxGEfGvBc8YUcfZnw",
+      "name" : "BDD"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_K18i4Sw1EfGvBc8YUcfZnw",
+      "name" : "DIR_RACINE"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_XEKKMCxLEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_XE5KBCxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_Encoding"
+    }, {
+      "id" : "_XE5KASxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_FieldSeparator"
+    }, {
+      "id" : "_XE5KAyxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_File"
+    }, {
+      "id" : "_XE5KBSxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_Header"
+    }, {
+      "id" : "_XE5KAixLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_RowSeparator"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_H-0YMCxKEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_H_cqVCxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_Encoding"
+    }, {
+      "id" : "_H_cqUSxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_FieldSeparator"
+    }, {
+      "id" : "_H_cqUyxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_File"
+    }, {
+      "id" : "_H_cqVSxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_Header"
+    }, {
+      "id" : "_H_cqUixKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_RowSeparator"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "parameterList" : [ {
+      "id" : "_t16vMdWAEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Dir"
+    }, {
+      "id" : "_BLSocNWBEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Filename"
+    } ]
+  }, {
+    "contextName" : "QUAL",
+    "repoId" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_pEMacixGEfGvBc8YUcfZnw",
+      "name" : "BDD"
+    } ]
+  }, {
+    "contextName" : "QUAL",
+    "repoId" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_K18i5Sw1EfGvBc8YUcfZnw",
+      "name" : "DIR_RACINE"
+    } ]
+  }, {
+    "contextName" : "QUAL",
+    "repoId" : "_XEKKMCxLEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_XE5KBCxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_Encoding"
+    }, {
+      "id" : "_XE5KASxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_FieldSeparator"
+    }, {
+      "id" : "_XE5KAyxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_File"
+    }, {
+      "id" : "_XE5KBSxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_Header"
+    }, {
+      "id" : "_XE5KAixLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_RowSeparator"
+    } ]
+  }, {
+    "contextName" : "QUAL",
+    "repoId" : "_H-0YMCxKEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_H_cqVCxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_Encoding"
+    }, {
+      "id" : "_H_cqUSxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_FieldSeparator"
+    }, {
+      "id" : "_H_cqUyxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_File"
+    }, {
+      "id" : "_H_cqVSxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_Header"
+    }, {
+      "id" : "_H_cqUixKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_RowSeparator"
+    } ]
+  }, {
+    "contextName" : "QUAL",
+    "repoId" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "parameterList" : [ {
+      "id" : "_CODtBNWBEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Dir"
+    }, {
+      "id" : "_CODtBdWBEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Filename"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_WlMIgCxGEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_pEMacCxGEfGvBc8YUcfZnw",
+      "name" : "BDD"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_K1ZwUCw1EfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_K18i4Sw1EfGvBc8YUcfZnw",
+      "name" : "DIR_RACINE"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_XEKKMCxLEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_XE5KBCxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_Encoding"
+    }, {
+      "id" : "_XE5KASxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_FieldSeparator"
+    }, {
+      "id" : "_XE5KAyxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_File"
+    }, {
+      "id" : "_XE5KBSxLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_Header"
+    }, {
+      "id" : "_XE5KAixLEfGvBc8YUcfZnw",
+      "name" : "FICHIER_COLLABORATEUR_RowSeparator"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_H-0YMCxKEfGvBc8YUcfZnw",
+    "parameterList" : [ {
+      "id" : "_H_cqVCxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_Encoding"
+    }, {
+      "id" : "_H_cqUSxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_FieldSeparator"
+    }, {
+      "id" : "_H_cqUyxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_File"
+    }, {
+      "id" : "_H_cqVSxKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_Header"
+    }, {
+      "id" : "_H_cqUixKEfGvBc8YUcfZnw",
+      "name" : "FICHIER_DEPUTE_RowSeparator"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_t1w-MNWAEe6ULJNqAYJ87Q",
+    "parameterList" : [ {
+      "id" : "_t16vMdWAEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Dir"
+    }, {
+      "id" : "_BLSocNWBEe6ULJNqAYJ87Q",
+      "name" : "P_VAR_LOG_Filename"
+    } ]
+  } ]
+}

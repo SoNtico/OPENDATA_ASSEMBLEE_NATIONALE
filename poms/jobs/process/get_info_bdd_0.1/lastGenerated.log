@@ -1,0 +1,55 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/C:/Talend/Studio/plugins/org.eclipse.m2e.maven.runtime.slf4j.simple_1.18.0.20210402-1458/jars/slf4j-simple-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [file:/C:/Talend/Studio/configuration/org.eclipse.osgi/446/0/.cp/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.SimpleLoggerFactory]
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---< org.example.opendata_assemblee_nationale.service:GET_INFO_BDD >----
+[INFO] Building OPENDATA_ASSEMBLEE_NATIONALE GET_INFO_BDD-0.1.0 (0.1,Jobs) Bundle 0.1.0
+[INFO] -------------------------------[ bundle ]-------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:resources (default-resources) @ GET_INFO_BDD ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 3 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.6.1:compile (default-compile) @ GET_INFO_BDD ---
+[INFO] Not compiling main sources
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:testResources (default-testResources) @ GET_INFO_BDD ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.6.1:testCompile (default-testCompile) @ GET_INFO_BDD ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- maven-surefire-plugin:2.20:test (default-test) @ GET_INFO_BDD ---
+[INFO] Downloading from : https://repo1.maven.org/maven2/junit/junit/4.13.2/junit-4.13.2.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/junit/junit/4.13.2/junit-4.13.2.pom (27 kB at 90 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/junit/junit/4.12/junit-4.12.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/junit/junit/4.12/junit-4.12.pom (24 kB at 464 kB/s)
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- maven-bundle-plugin:5.1.1:bundle (default-bundle) @ GET_INFO_BDD ---
+[WARNING] Bundle org.example.opendata_assemblee_nationale.service:GET_INFO_BDD:bundle:0.1.0 : Invalid package name: '@BundleConfigExportPackage@' in Export-Package
+[WARNING] Bundle org.example.opendata_assemblee_nationale.service:GET_INFO_BDD:bundle:0.1.0 : Invalid package name: '@BundleConfigImportPackage@' in Import-Package
+[INFO] 
+[INFO] --- maven-assembly-plugin:3.0.0:single (default) @ GET_INFO_BDD ---
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-shared-utils/3.1.0/maven-shared-utils-3.1.0.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-shared-utils/3.1.0/maven-shared-utils-3.1.0.pom (5.0 kB at 77 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/commons-codec/commons-codec/1.6/commons-codec-1.6.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/commons-codec/commons-codec/1.6/commons-codec-1.6.pom (11 kB at 153 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-shared-utils/3.0.1/maven-shared-utils-3.0.1.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/maven/shared/maven-shared-utils/3.0.1/maven-shared-utils-3.0.1.pom (4.6 kB at 94 kB/s)
+[INFO] Downloading from : https://repo1.maven.org/maven2/org/apache/commons/commons-compress/1.11/commons-compress-1.11.pom
+[INFO] Downloaded from : https://repo1.maven.org/maven2/org/apache/commons/commons-compress/1.11/commons-compress-1.11.pom (13 kB at 251 kB/s)
+[INFO] Reading assembly descriptor: C:\Talend\workspace_talend\OPENDATA_ASSEMBLEE_NATIONALE\poms\jobs\process\get_info_bdd_0.1/src/main/assemblies/assembly.xml
+[WARNING] The following patterns were never triggered in this artifact inclusion filter:
+o  'org.example.opendata_assemblee_nationale.service:GET_INFO_BDD:jar:0.1.0'
+
+[INFO] Building jar: C:\Talend\workspace_talend\OPENDATA_ASSEMBLEE_NATIONALE\poms\jobs\process\get_info_bdd_0.1\target\GET_INFO_BDD-bundle-0.1.0.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.430 s
+[INFO] Finished at: 2026-04-02T10:44:16+02:00
+[INFO] ------------------------------------------------------------------------

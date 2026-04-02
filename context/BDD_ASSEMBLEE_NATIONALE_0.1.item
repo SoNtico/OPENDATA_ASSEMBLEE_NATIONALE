@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_WmWmICxGEfGvBc8YUcfZnw" confirmationNeeded="false" name="DEV">
+    <contextParameter xmi:id="_pEMacCxGEfGvBc8YUcfZnw" comment="" name="BDD" prompt="BDD?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_WmWmIixGEfGvBc8YUcfZnw" confirmationNeeded="false" name="PRD">
+    <contextParameter xmi:id="_pEMacSxGEfGvBc8YUcfZnw" comment="" name="BDD" prompt="BDD?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_WmWmJCxGEfGvBc8YUcfZnw" confirmationNeeded="false" name="QUAL">
+    <contextParameter xmi:id="_pEMacixGEfGvBc8YUcfZnw" comment="" name="BDD" prompt="BDD?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  </talendfile:ContextType>
+</xmi:XMI>

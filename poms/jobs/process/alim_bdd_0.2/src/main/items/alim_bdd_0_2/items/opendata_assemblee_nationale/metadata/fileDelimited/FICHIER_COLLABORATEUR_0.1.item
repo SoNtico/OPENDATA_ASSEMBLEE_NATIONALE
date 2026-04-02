@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_uW2NkCxLEfGvBc8YUcfZnw" name="FICHIER_COLLABORATEUR" dataPackage="_uW2NkSxLEfGvBc8YUcfZnw" ContextMode="true" ContextId="_XEKKMCxLEfGvBc8YUcfZnw" contextName="Default" Server="Localhost 127.0.0.1" FilePath="context.FICHIER_COLLABORATEUR_File" Encoding="context.FICHIER_COLLABORATEUR_Encoding" FieldSeparatorValue="context.FICHIER_COLLABORATEUR_FieldSeparator" RowSeparatorType="Custom String" RowSeparatorValue="context.FICHIER_COLLABORATEUR_RowSeparator" UseHeader="true" HeaderValue="context.FICHIER_COLLABORATEUR_Header" FirstLineCaption="true" EscapeType="CSV" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true" FieldSeparatorType="Custom UTF8"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_uW2NkSxLEfGvBc8YUcfZnw" name="default" dataManager="_uW2NkCxLEfGvBc8YUcfZnw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_uW2NkixLEfGvBc8YUcfZnw" id="_rspGkCxKEfGvBc8YUcfZnw" label="collaborateur_metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_uW2NkyxLEfGvBc8YUcfZnw" label="id" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_uW2NlCxLEfGvBc8YUcfZnw" label="nom_depute" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_uW2NlSxLEfGvBc8YUcfZnw" label="prenom_depute" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_uW2NlixLEfGvBc8YUcfZnw" label="nom_collab" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_uW2NlyxLEfGvBc8YUcfZnw" label="prenom_collab" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

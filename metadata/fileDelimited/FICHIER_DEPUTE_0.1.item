@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_gdTgUCxKEfGvBc8YUcfZnw" name="FICHIER_DEPUTE" id="_gc-wMCxKEfGvBc8YUcfZnw" dataPackage="_gdTgUSxKEfGvBc8YUcfZnw" ContextMode="true" ContextId="_H-0YMCxKEfGvBc8YUcfZnw" contextName="Default" Server="Localhost 127.0.0.1" FilePath="context.FICHIER_DEPUTE_File" Encoding="context.FICHIER_DEPUTE_Encoding" FieldSeparatorValue="context.FICHIER_DEPUTE_FieldSeparator" RowSeparatorValue="context.FICHIER_DEPUTE_RowSeparator" UseHeader="true" HeaderValue="context.FICHIER_DEPUTE_Header" FirstLineCaption="true" EscapeType="CSV" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true" FieldSeparatorType="Custom UTF8"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_gdTgUSxKEfGvBc8YUcfZnw" name="default" dataManager="_gdTgUCxKEfGvBc8YUcfZnw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_gdTgUixKEfGvBc8YUcfZnw" id="_rtepgCxJEfGvBc8YUcfZnw" label="Depute_Metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgUyxKEfGvBc8YUcfZnw" label="id" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgVCxKEfGvBc8YUcfZnw" label="legislature" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgVSxKEfGvBc8YUcfZnw" label="civ" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgVixKEfGvBc8YUcfZnw" label="nom" length="16" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgVyxKEfGvBc8YUcfZnw" label="prenom" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgWCxKEfGvBc8YUcfZnw" label="villeNaissance" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgWSxKEfGvBc8YUcfZnw" label="naissance" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgWixKEfGvBc8YUcfZnw" label="age" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgWyxKEfGvBc8YUcfZnw" label="groupe" length="47" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgXCxKEfGvBc8YUcfZnw" label="groupeAbrev" length="14" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgXSxKEfGvBc8YUcfZnw" label="departementNom" length="26" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgXixKEfGvBc8YUcfZnw" label="departementCode" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgXyxKEfGvBc8YUcfZnw" label="circo" length="22" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgYCxKEfGvBc8YUcfZnw" label="datePriseFonction" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgYSxKEfGvBc8YUcfZnw" label="job" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgYixKEfGvBc8YUcfZnw" label="mail" length="45" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgYyxKEfGvBc8YUcfZnw" label="twitter" length="44" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgZCxKEfGvBc8YUcfZnw" label="facebook" length="48" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgZSxKEfGvBc8YUcfZnw" label="website" length="28" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgZixKEfGvBc8YUcfZnw" label="nombreMandats" length="47" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgZyxKEfGvBc8YUcfZnw" label="experienceDepute" length="25" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgaCxKEfGvBc8YUcfZnw" label="scoreParticipation" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgaSxKEfGvBc8YUcfZnw" label="scoreParticipationSpecialite" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgaixKEfGvBc8YUcfZnw" label="scoreLoyaute" length="-1" precision="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgayxKEfGvBc8YUcfZnw" label="scoreMajorite" length="-1" precision="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgbCxKEfGvBc8YUcfZnw" label="dateMaj" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgbSxKEfGvBc8YUcfZnw" label="Column26" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_gdTgbixKEfGvBc8YUcfZnw" label="Column27" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

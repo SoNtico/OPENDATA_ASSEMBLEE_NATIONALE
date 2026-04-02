@@ -1,0 +1,8 @@
+**/jobInfo.properties
+.JETEmitters/
+.Java/
+.metadata/
+OPENDATA_ASSEMBLEE_NATIONALE/code/routines/system/*.*
+OPENDATA_ASSEMBLEE_NATIONALE/temp/
+OPENDATA_ASSEMBLEE_NATIONALE/sqlPatterns/
+OPENDATA_ASSEMBLEE_NATIONALE/talend.project
